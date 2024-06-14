@@ -1,0 +1,23 @@
+server:
+  port: 8081
+  address: 0.0.0.0
+spring:
+#  datasource:
+#    driver-class-name: com.mysql.cj.jdbc.Driver
+#    url: jdbc:mysql://127.0.0.1:3306/file?useUnicode=yes&characterEncoding=UTF-8&allowMultiQueries=true&useSSL=false&serverTimezone=GMT%2b8 #url
+#    username: root  #用户名
+#    password: 199651888  #密码
+#  mvc:
+#    hiddenmethod:
+#      filter:
+#        enabled: true
+#
+  servlet:
+    multipart:
+      max-request-size: 5GB
+      max-file-size: 1GB
+#
+#  jpa:
+#    show-sql: true
+#    hibernate:
+#      ddl-auto: update
